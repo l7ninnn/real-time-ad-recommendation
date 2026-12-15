@@ -1,0 +1,14 @@
+# Local environment and editor settings
+.venv/
+.idea/
+__pycache__/
+.ipynb_checkpoints/
+
+# Dataset and generated outputs
+/2019-Oct.csv
+/data/
+/artifacts/
+
+# Downloaded YOLO weights
+/yolo11n.pt
+
