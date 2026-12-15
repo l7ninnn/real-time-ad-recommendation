@@ -106,5 +106,3 @@ REES46 records views, carts, and purchases. It contains no ad impressions or cli
 
 **Mohammed Ayoub Hanine**  
 Master’s in Machine Learning and Artificial Intelligence  
-Database for Machine Learning · Academic year 2026–2027  
-Supervised by **Abdlatif Elouassiri**
